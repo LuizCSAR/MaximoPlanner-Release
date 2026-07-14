@@ -1,4 +1,4 @@
 # MaximoPlanner-Release
 Releases for MaximoPlanner
 
-Current Version v1.1.0
+Current Version v1.1.1
